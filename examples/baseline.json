@@ -1,0 +1,76 @@
+{
+  "id": "demo",
+  "width": 1080,
+  "height": 1920,
+  "durationSeconds": 7,
+  "videoTracks": [
+    {
+      "clips": [
+        {
+          "start": 0,
+          "end": 3,
+          "inPoint": 0,
+          "outPoint": 3,
+          "name": "sample.mp4"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "inPoint": 10,
+          "outPoint": 13,
+          "name": "sample.mp4"
+        }
+      ]
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    },
+    {
+      "clips": []
+    }
+  ],
+  "audioTracks": [
+    {
+      "clips": [
+        {
+          "start": 0,
+          "end": 3,
+          "inPoint": 0,
+          "outPoint": 3,
+          "name": "sample.mp4"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "inPoint": 10,
+          "outPoint": 13,
+          "name": "sample.mp4"
+        }
+      ]
+    }
+  ]
+}

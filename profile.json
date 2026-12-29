@@ -1,0 +1,19 @@
+{
+  "name": "Demo",
+  "baseline": "examples/baseline.json",
+  "sequence": "demo",
+  "asr": "examples/asr.json",
+  "runs": "1-2",
+  "skipCovered": [],
+  "mapping": "studio/config/roman_urdu_mapping.json",
+  "tracks": {
+    "caption": 7,
+    "portrait": 9,
+    "context": 10,
+    "title": 11
+  },
+  "origin": "relative",
+  "fps": "30000/1001",
+  "audio": 1,
+  "display": "NDF"
+}
