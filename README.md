@@ -53,3 +53,7 @@ The production reference used Windows, Python 3.12, Premiere 23.2 and adobe-prem
 - Cover generation and final Premiere exports are agent-assisted steps in [Delivery](docs/DELIVERY.md). The offline render produces graphics XML, not a finished MP4.
 
 Do not commit jobs, local profiles, media, source transcripts or credentials. Retain each job folder while Premiere references its files. See [AGENTS.md](AGENTS.md) before modifying the pipeline.
+
+## Pre-switched interviews
+
+Before caption assembly, follow [the merged recording workflow](docs/MERGED-REELS.md) for speaker crops, continuous audio, graphics and two-frame covers. Run studio/merged_reels.py from the repository root.
