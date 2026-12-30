@@ -10,3 +10,7 @@ Read studio-root.txt beside this file when installed. Otherwise use the reposito
 3. Transcribe the original source locally. Map word midpoints through each clip's in point. Listen to uncertain passages and repeated refrains. Review every REVIEW token and preserve the original word IDs. Recheck titles against the recording. When the title and audio disagree, surface the difference.
 4. Render a preview, then run and validate. Keep transparent artwork clear of faces and captions. If authorized, use native, stage and assemble only on the matching review copy. Inspect before retrying a timed-out operation.
 5. For covers and delivery, follow docs/DELIVERY.md. Take a distinct source still from each reel, match the existing design, verify script and part number, and check exactly two visible opening frames. Export only when requested. Report individual paths, durations, checks and unresolved issues.
+
+## Pre-switched interviews
+
+Before caption assembly, follow [the merged recording workflow](../../docs/MERGED-REELS.md) for speaker crops, continuous audio, graphics and two-frame covers. Run studio/merged_reels.py from the repository root.
