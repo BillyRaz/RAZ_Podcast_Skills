@@ -14,3 +14,5 @@ Read studio-root.txt beside this file when installed. Otherwise use the reposito
 ## Pre-switched interviews
 
 Before caption assembly, follow [the merged recording workflow](../../docs/MERGED-REELS.md) for speaker crops, continuous audio, graphics and two-frame covers. Run studio/merged_reels.py from the repository root.
+
+Use the actual first-frame cover subject from each source reel. Preserve original facial pixels and expression. Composite typography separately over the source still. Do not regenerate, retouch or replace faces. Compare the cover against the source before placement.
