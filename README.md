@@ -2,11 +2,11 @@
 
 Build portrait podcast reels from a Premiere edit. Map Urdu speech to timeline cuts, review Roman Urdu spelling, render highlighted captions and transparent B-roll, then check individual MP4 deliveries. The included Codex skill guides an agent through the same workflow.
 
-**Start here** · [Download ZIP](https://github.com/BillyRaz/RAZ_Podcast_Skills/archive/refs/heads/main.zip) · [Production walkthrough](docs/WORKFLOW.md) · [Thumbnail and export guide](docs/DELIVERY.md) · [Agent instructions](skills/raz-podcast/SKILL.md)
+**Start here** · [Download ZIP](https://github.com/BillyRaz/RAZ_Podcast_Skills/archive/refs/heads/main.zip) · [Production walkthrough](docs/WORKFLOW.md) · [Thumbnail and export guide](docs/DELIVERY.md) · [Codex instructions on GitHub](https://github.com/BillyRaz/RAZ_Podcast_Skills/blob/main/skills/raz-podcast/SKILL.md)
 
 ## Marketplace distribution
 
-For Agensi, see the [marketplace skill](SKILL.md) and [submission guide](docs/AGENSI.md) for buyer requirements, permissions, listing copy, packaging and review. The GitHub/Codex local installation below is separate and unchanged. No marketplace approval is implied.
+For Agensi, see the [marketplace skill](SKILL.md) and [submission guide](docs/AGENSI.md) for buyer requirements, permissions, listing copy, packaging and review. The Agensi review ZIP excludes the nested Codex skill. Use the full GitHub checkout or GitHub ZIP for the setup commands below, including `-InstallSkill`. No marketplace approval is implied.
 
 ## Try it without footage
 
