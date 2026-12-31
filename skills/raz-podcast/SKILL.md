@@ -1,9 +1,11 @@
 ---
 name: raz-podcast
-description: Prepare and verify vertical podcast reels in Premiere Pro with the RAZ Studio workflow. Use for Urdu and English transcription, Roman Urdu word highlights, B-roll, two-frame covers, and separate day-folder MP4 exports.
+description: Prepare and verify vertical podcast reels and landscape episode assets in Premiere Pro with the RAZ Studio workflow. Use for Urdu and English transcription, Roman Urdu word highlights, B-roll, two-frame covers, and separate day-folder MP4 exports.
 ---
 
 Read studio-root.txt beside this file when installed. Otherwise use the repository two directories above. Work from that root and read AGENTS.md and docs/WORKFLOW.md. Use the repository virtual environment. For a missing installation, follow README.md.
+
+For landscape episodes, use the configured workspace's docs/LONGFORM.md and app.py longform commands separately from reel assembly. Confirm the saved revision, sequence, export range and permitted changes. Review competing source matches and chapter titles manually. For tags only, generate the two PNGs and leave audio, intro, gaps, timeline and end card untouched. Never write a Premiere project with these tools.
 
 1. Identify the requested project, sequence, marked range and destination. Inspect the live host and recent editorial changes. Check FPS, track locks, muted and disabled clips, source filenames and trims. Stop on conflicting identities. Never reuse a previous day's sequence IDs.
 2. Use app.py snapshot and planner. Compare detected audio runs with the intended reels. Keep native edits, linked audio, effects, gaps and camera tracks. Use a fresh review copy for writes.

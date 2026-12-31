@@ -1,6 +1,6 @@
 # From marked edit to review
 
-Run commands at the repository root after setup.
+Run commands at the repository root after setup. For landscape work, follow [the offline episode workflow](LONGFORM.md) instead of the live reel steps. If setup used -ExistingPython, use that same interpreter in place of .venv below.
 
 ```powershell
 $python = ".\.venv\Scripts\python.exe"

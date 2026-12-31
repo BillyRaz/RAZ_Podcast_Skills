@@ -16,3 +16,5 @@ if __name__=="__main__":
     assert len(data("manifest.json")["clips"])==6
     print(run("validate","--job",job))
     print("Passed offline job",job)
+    subprocess.run([sys.executable,"-B",str(root/"tools/longform/test_delta.py"),
+                    r"C:\Windows\Fonts\seguibli.ttf"],cwd=root,check=True)

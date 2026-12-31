@@ -1,8 +1,8 @@
 ---
 name: raz-podcast-skills
-description: "Plan, prepare and verify 1080x1920 podcast reels for Adobe Premiere Pro on Windows. Use for source-timed Urdu or English transcription, Roman Urdu caption review and word highlights, transparent B-roll, two-frame covers and individual MP4 export checks. Requires a locally configured Windows/Python RAZ Podcast Skills workspace for execution; Premiere Pro and its local MCP panel are required only for live timeline operations."
+description: "Plan, prepare and verify 1080x1920 podcast reels and prepare landscape episode assets for Adobe Premiere Pro on Windows. Use for source-timed Urdu or English transcription, Roman Urdu caption review and word highlights, transparent B-roll, two-frame covers and individual MP4 export checks. Requires a locally configured Windows/Python RAZ Podcast Skills workspace for execution; Premiere Pro and its local MCP panel are required only for live timeline operations."
 summary: "Guarded local podcast-to-reels workflow: transcript mapping, Roman Urdu highlights, graphics XML, Premiere review and delivery verification."
-version: "1.0.0"
+version: "1.1.0"
 tags: [video-editing, podcast, premiere-pro, captions]
 keywords: [roman urdu, vertical reels, podcast clips, premiere pro, word highlights, b-roll]
 use_cases: [Prepare podcast reel plans and caption review, Render local highlighted captions, Verify individual vertical MP4 exports]
@@ -23,6 +23,8 @@ This is an agent playbook for a buyer's own editing workstation, not a hosted ed
 | Optional artwork | User-approved image assets; separately installed Raz_Vector is optional |
 
 The packaged source is provided for review. Marketplace delivery is instructions and text references, not a turnkey installer or a persistent local checkout. For execution, the buyer must already have the matching local RAZ Podcast Skills workspace, with dependencies configured. Ask them for the workspace location if it is not evident. Do not fetch, install or run downloaded code, recreate marketplace-distributed files on disk, change OS settings, or start an external service automatically. If the local workspace or tools are missing, provide the plan and requirements and stop before execution. A buyer may arrange their existing local workspace separately using the public GitHub project and official dependency sources. Do not assume that a cloud-only agent can access a local Premiere session.
+
+For landscape episodes, use the configured workspace's docs/LONGFORM.md and app.py longform commands separately from reel assembly. Confirm the saved revision, sequence, export range and permitted changes. Review competing source matches and chapter titles manually. For tags only, generate the two PNGs and leave audio, intro, gaps, timeline and end card untouched. Never write a Premiere project with these tools.
 
 ## Workflow
 

@@ -8,7 +8,7 @@ This guide is for the creator preparing the marketplace submission. The root [SK
 
 **Short summary:** Prepare, review and verify vertical podcast clips on your Windows editing workstation, from source-timed Urdu/English speech to highlighted Roman Urdu captions, transparent visual inserts, two-frame covers and separate exports.
 
-**Description:** A video-editing playbook and local Python toolkit for podcast editors who use Adobe Premiere Pro. It maps speech timings to marked edit runs, preserves editorial decisions, produces reviewable Roman Urdu caption highlights and transparent graphics XML, and guides guarded assembly and export verification. The offline demo uses synthetic data and works without Premiere or a transcription model. Full rendering requires an existing configured Windows/Python RAZ Podcast Skills workspace; live editing requires a licensed Premiere Pro installation and compatible local MCP bridge. It does not host videos, generate full finished videos without Premiere, or guarantee spelling/editorial accuracy. Human review remains essential.
+**Description:** A video-editing playbook and local Python toolkit for podcast editors who use Adobe Premiere Pro. It maps speech timings to marked edit runs, preserves editorial decisions, produces reviewable Roman Urdu caption highlights and transparent graphics XML, and guides guarded assembly and export verification. For landscape episodes it also prepares chapter candidates, paired name tags, framed images and PCM16 bed extensions offline. The offline demo uses synthetic data and works without Premiere or a transcription model. Full rendering requires an existing configured Windows/Python RAZ Podcast Skills workspace; live editing requires a licensed Premiere Pro installation and compatible local MCP bridge. It does not host videos, generate full finished videos without Premiere, or guarantee spelling/editorial accuracy. Human review remains essential.
 
 **Requires (enter separately):**
 
@@ -38,7 +38,7 @@ The production reference is Premiere 23.2 with adobe-premiere-pro-mcp 1.3.0; com
 From the repository root, on a clean committed revision, create a ZIP with one root SKILL.md and the documented source dependencies. This creator-only command uses Git's tracked files, not a working directory's private jobs or media. It excludes the nested Codex skill to avoid accidentally creating a two-skill marketplace pack.
 
 ```powershell
-git archive --format=zip --output="../RAZ_Podcast_Skills_Agensi.zip" HEAD -- SKILL.md README.md AGENTS.md app.py requirements.txt requirements-asr.txt setup.ps1 smoke_test.py transcribe.py verify_export.py profile.json docs examples studio
+git archive --format=zip --output="../RAZ_Podcast_Skills_Agensi.zip" HEAD -- SKILL.md README.md AGENTS.md app.py requirements.txt requirements-asr.txt setup.ps1 smoke_test.py transcribe.py verify_export.py profile.json docs examples studio tools/longform tools/build_demo.py
 ```
 
 The nested Codex skill and the `-InstallSkill` switch are for the separate GitHub checkout; the Agensi ZIP is a review/source package, not a local installation bundle. Do not package `.git`, `.venv`, model binaries, cached files, client media, project copies, job outputs, credentials, local profiles or logs. No fonts, Adobe binaries or models are distributed.
@@ -57,4 +57,4 @@ Submit the verified archive for review at [Agensi](https://www.agensi.io/sell) w
 
 ### Documentation preparation check (2026-12-31)
 
-The marketplace frontmatter and workflow reference paths were checked locally. The included six-word/two-reel source mapping, Roman conversion and a synthetic merged-reel continuity/two-frame-cover check passed on Python 3.12. The full existing smoke test did not run on the Linux review machine because the production engine imports Windows-only `msvcrt`; the required Windows caption font and live host were not tested there. Run the documented Windows smoke test before submitting. No production Python files, project media or runtime settings were changed.
+The marketplace frontmatter and workflow reference paths were checked locally. The included six-word/two-reel source mapping, Roman conversion and a synthetic merged-reel continuity/two-frame-cover check passed on Python 3.12. The original smoke test did not run on the Linux review machine because the production engine imports Windows-only `msvcrt`; the required Windows caption font and live host were not tested there. See the Windows setup and synthetic checks in README.md for the current release. No production Python files, project media or runtime settings were changed.

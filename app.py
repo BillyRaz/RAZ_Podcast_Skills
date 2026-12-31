@@ -4,7 +4,13 @@ os.chdir(Path(__file__).resolve().parent)
 sys.path.insert(0,str(Path('studio').resolve()))
 from core import *
 def main():
- a=argparse.ArgumentParser()
+ if sys.argv[1:2]==['longform']:
+  import subprocess
+  args=sys.argv[2:]
+  script='tags.py' if args[:1]==['tags'] else 'longform.py'
+  if script=='tags.py': args=args[1:]
+  raise SystemExit(subprocess.call([sys.executable,str(Path('tools/longform')/script),*args]))
+ a=argparse.ArgumentParser(epilog='Landscape tools: app.py longform --help or app.py longform tags --help')
  a.add_argument('action',choices='doctor dry run convert preview status pause resume validate planner reconcile proof stage assemble combine benchmark native review-asr compare snapshot probe'.split())
  a.add_argument('--profile',default='profile.json')
  a.add_argument('--job')

@@ -8,6 +8,21 @@ Build portrait podcast reels from a Premiere edit. Map Urdu speech to timeline c
 
 For Agensi, see the [marketplace skill](SKILL.md) and [submission guide](docs/AGENSI.md) for buyer requirements, permissions, listing copy, packaging and review. The Agensi review ZIP excludes the nested Codex skill. Use the full GitHub checkout or GitHub ZIP for the setup commands below, including `-InstallSkill`. No marketplace approval is implied.
 
+## Landscape episodes and existing Windows setups
+
+[Long-form tools](docs/LONGFORM.md) read saved sequences, match topic cuts to episode placements, format reviewed chapters, extend an isolated PCM16 music bed and render framed images or paired name tags. Run these offline commands separately from reel assembly. They never write Premiere projects.
+
+If a Python 3.12 x64 virtual environment already has the [core packages](requirements.txt), point setup at its interpreter. This skips pip and the Python launcher. Use the same interpreter for later commands. The example matches the tested workstation layout. Adjust the path for your machine.
+
+~~~powershell
+$py = Join-Path $HOME "AI-Tools\.venv\Scripts\python.exe"
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\setup.ps1 -ExistingPython $py -SmokeTest
+& $py app.py longform --help
+& $py app.py longform tags --help
+~~~
+
+The command applies RemoteSigned only to that PowerShell process. Review setup.ps1 before running. The smoke test uses synthetic data and Segoe UI Black Italic. The reference environment used Python 3.12.10, Pillow 13.0.0, NumPy 2.5.4 and OpenCV 5.1.0. For live work only, see [bridge setup](docs/WORKFLOW.md). The release includes no virtual environment, fonts, recordings or models.
+
 ## Try it without footage
 
 Use Windows 10 or 11, [Python 3.12 x64](https://www.python.org/downloads/windows/) with the py launcher, PowerShell and Segoe UI Black Italic (seguibli.ttf). Extract the ZIP to a writable folder or clone it with [Git](https://git-scm.com/downloads/win). Run from the extracted repository root. ZIP users can skip the first two commands.
@@ -20,6 +35,8 @@ cd RAZ_Podcast_Skills
 ```
 
 Setup builds a project-local environment and runs a dry plan. The smoke test maps a synthetic six-word transcript across two reels, renders six caption clips, then checks XML and media hashes. Look for **Passed offline job** and open the matching folder under jobs. This demo requires neither Premiere nor a model.
+
+To regenerate only the sample profile and example JSON, run tools/build_demo.py with a new destination such as jobs/demo-copy. The bundled samples already work without this step.
 
 ## Install the agent and speech tools
 
