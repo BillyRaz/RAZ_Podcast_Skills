@@ -4,6 +4,10 @@ Build portrait podcast reels from a Premiere edit. Map Urdu speech to timeline c
 
 **Start here** · [Download ZIP](https://github.com/BillyRaz/RAZ_Podcast_Skills/archive/refs/heads/main.zip) · [Production walkthrough](docs/WORKFLOW.md) · [Thumbnail and export guide](docs/DELIVERY.md) · [Agent instructions](skills/raz-podcast/SKILL.md)
 
+## Marketplace distribution
+
+For Agensi, see the [marketplace skill](SKILL.md) and [submission guide](docs/AGENSI.md) for buyer requirements, permissions, listing copy, packaging and review. The GitHub/Codex local installation below is separate and unchanged. No marketplace approval is implied.
+
 ## Try it without footage
 
 Use Windows 10 or 11, [Python 3.12 x64](https://www.python.org/downloads/windows/) with the py launcher, PowerShell and Segoe UI Black Italic (seguibli.ttf). Extract the ZIP to a writable folder or clone it with [Git](https://git-scm.com/downloads/win). Run from the extracted repository root. ZIP users can skip the first two commands.
